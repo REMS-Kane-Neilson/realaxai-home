@@ -25,14 +25,15 @@
 <body>
   <main>
     <h1>Realax Bridge Privacy Policy</h1>
-    <p class="meta">Effective 9 November 2026</p>
+    <p class="meta">Effective 31 December 2026</p>
 
-    <p>Realax Bridge is a browser extension published by Realax AI. It copies maintenance requests and unit lists from a property management system you are already logged into (such as Yardi Breeze) into your Realax AI Lite account. It runs only in your browser, only on pages you are already logged into, and only while you start it.</p>
+    <p>Realax Bridge is a browser extension published by Realax AI. It copies maintenance requests, unit lists and repair vendors from a property management system you are already logged into (such as Yardi Breeze) into your Realax AI Lite account and, when you agree, updates the status of a request in that system. It runs only in your browser, only on pages you are already logged into, and only while you start it.</p>
 
     <h2>What it collects</h2>
     <ul>
       <li><strong>Unit imports</strong> read unit numbers, status, bedrooms, baths, size and market rent straight from the page. No screenshots and no tenant names are taken.</li>
       <li><strong>Maintenance request imports</strong> take screenshots of the page during a run and read the request fields from them. These fields may include tenant names, phone numbers and email addresses as they appear in the request.</li>
+      <li><strong>Vendor imports</strong> read the vendor list straight from the page: company name, address, phone, email, status and notes. No screenshots are taken.</li>
       <li><strong>Your Realax AI Lite session token</strong>, read from your open Realax AI Lite tab, so the extension can call that server on your behalf.</li>
       <li><strong>Your licence key</strong>, which you enter in the extension's settings.</li>
     </ul>
@@ -40,19 +41,23 @@
     <h2>Where it goes</h2>
     <ul>
       <li>Screenshots and the fields read from them are sent over HTTPS to your Realax AI Lite server (property.realaxai.com). That server passes screenshots to the Realax-hosted vision model that reads them, and stores the imported requests in your account.</li>
+      <li>Vendors chosen for your project are stored in your Realax AI Lite account after you confirm. When a vendor's name does not show what kind of repair it does, the name and the first part of its notes are sent through the same server to the same model, which answers with the repair type.</li>
       <li>Screenshots are also kept in your browser for 30 days as an audit trail of each run, then deleted automatically.</li>
       <li>Nothing is sent to any third party, sold, or used for advertising.</li>
     </ul>
 
+    <h2>What it changes in the source system</h2>
+    <p>One thing, and only when you agree each time. When a work order that came from the source system moves to a new step in Realax AI Lite, the extension asks whether to update the Status of the matching request in the source system. If you agree, it opens that request, changes only the Status field, saves, and records the update in the work order's history in Realax AI Lite. To know when to ask, it checks with your Realax AI Lite server every few seconds while a Realax AI Lite tab is open.</p>
+
     <h2>What it never does</h2>
     <ul>
       <li>Log in on your behalf or see, store or send your password for the source system.</li>
-      <li>Change, create or delete any data in the source system. It only reads.</li>
-      <li>Read pages on its own, or on any site other than the source system and Realax AI Lite. The only background task is a daily clean-up of screenshots older than 30 days.</li>
+      <li>Change, create or delete anything else in the source system. Apart from the Status update described above, it only reads.</li>
+      <li>Read pages on its own, or on any site other than the source system and Realax AI Lite. The only background tasks are the status check described above and a daily clean-up of screenshots older than 30 days.</li>
     </ul>
 
     <h2>Your choices</h2>
-    <p>You decide when a run starts and can stop it at any time. Removing the extension from Chrome deletes everything it kept in your browser. To have imported requests removed from your Realax AI Lite account, delete them there or contact us.</p>
+    <p>You decide when a run starts and can stop it at any time. Removing the extension from Chrome deletes everything it kept in your browser. To have imported requests or vendors removed from your Realax AI Lite account, delete them there or contact us.</p>
 
     <h2>Changes</h2>
     <p>If this policy changes, the new version will be posted on this page with a new effective date.</p>
